@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<!-- ===================== NAVBAR FRAGMENT ===================== -->
+<nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark cinema-navbar sticky-top">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" th:href="@{/}">
+            <span class="brand-icon">🎬</span>
+            <span class="brand-text">CinéManager</span>
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarMain" aria-controls="navbarMain"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto gap-1">
+                <li class="nav-item">
+                    <a class="nav-link d-flex align-items-center gap-1 px-3 py-2 rounded nav-pill" th:href="@{/films}">
+                        <i class="bi bi-film"></i> Films
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link d-flex align-items-center gap-1 px-3 py-2 rounded nav-pill" th:href="@{/seances}">
+                        <i class="bi bi-calendar-event"></i> Séances
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link d-flex align-items-center gap-1 px-3 py-2 rounded nav-pill" th:href="@{/billets}">
+                        <i class="bi bi-ticket-perforated"></i> Billets
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===================== FOOTER FRAGMENT ===================== -->
+<footer th:fragment="footer" class="cinema-footer mt-auto py-4">
+    <div class="container text-center">
+        <p class="mb-1 footer-text">
+            <i class="bi bi-camera-reels me-1"></i>
+            <strong>CinéManager</strong> &mdash; Application de gestion de cinéma
+        </p>
+        <p class="mb-0 footer-sub text-muted small">© 2026 CinéManager · Tous droits réservés</p>
+    </div>
+</footer>
+
+</html>
