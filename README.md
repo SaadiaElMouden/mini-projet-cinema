@@ -27,6 +27,8 @@ Elle permet de :
 ![](screens/strecture_projet2.png)
 ---
 ##  Fonctionnalités
+### Accueil
+![](screens/Accuiel.png)
 
 ### Gestion des films
 - *Ajouter un film*
